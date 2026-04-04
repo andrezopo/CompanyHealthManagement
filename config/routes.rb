@@ -1,8 +1,13 @@
 Rails.application.routes.draw do
   get "up" => "rails/health#show", as: :rails_health_check
 
+  # Swagger UI (HTML estático servido pelo Rails em desenvolvimento)
+  get "/api-docs", to: redirect("https://petstore.swagger.io/?url=http://localhost:3000/api/v1/swagger")
+
   namespace :api do
     namespace :v1 do
+      get "swagger", to: "swagger#index"
+
       # Autenticação
       post "auth/login",  to: "auth#login"
       post "auth/logout", to: "auth#logout"

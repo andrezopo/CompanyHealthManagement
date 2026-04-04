@@ -98,6 +98,9 @@ GEM
       irb (~> 1.10)
       reline (>= 0.3.8)
     dotenv (3.2.0)
+    dotenv-rails (3.2.0)
+      dotenv (= 3.2.0)
+      railties (>= 6.1)
     drb (2.2.3)
     ed25519 (1.4.0)
     erb (6.0.2)
@@ -324,6 +327,7 @@ GEM
       net-ssh (>= 2.8.0)
       ostruct
     stringio (3.2.0)
+    swagger-blocks (3.0.0)
     thor (1.5.0)
     thruster (0.1.19)
     thruster (0.1.19-aarch64-linux)
@@ -359,6 +363,7 @@ DEPENDENCIES
   brakeman
   bundler-audit
   debug
+  dotenv-rails
   image_processing (~> 1.2)
   jwt (~> 2.8)
   kamal
@@ -371,6 +376,7 @@ DEPENDENCIES
   solid_cable
   solid_cache
   solid_queue
+  swagger-blocks
   thruster
   tzinfo-data
 
